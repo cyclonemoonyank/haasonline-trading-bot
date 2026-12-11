@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_HaasOnline_Bot-FF6B35?style=for-the-badge)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download](https://img.shields.io/badge/⬇_Download_HaasOnline_Bot-FF6B35?style=for-the-badge)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 </div>
 
@@ -54,8 +54,8 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://gfwzarnzbxzf.github.io/win-pack/)
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 </div>
 
@@ -77,7 +77,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_HaasOnline_Bot-FF6B35?style=for-the-badge)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download](https://img.shields.io/badge/⬇_Download_HaasOnline_Bot-FF6B35?style=for-the-badge)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 </div>
 
